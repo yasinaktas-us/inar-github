@@ -1,1 +1,2 @@
 Welcome to Inar Academy's Git Tutorial!
+We o ffer courses on various topics!
