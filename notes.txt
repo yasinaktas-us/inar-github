@@ -1,0 +1,4 @@
+Project plannig:
+-Implement new features
+-Write documentation
+-Perform testing
